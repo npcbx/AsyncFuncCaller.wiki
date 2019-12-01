@@ -1,7 +1,9 @@
 
 1. download and import this plugins to your own porject(or create a new one).
 
-2. make sure the plugin is enabled;![enable plugin](https://sourceforge.net/projects/asyncfunccaller/files/screenShots/_____20191129154636.png/download)
+2. make sure the plugin is enabled;
+
+![enable plugin](https://github.com/npcbx/AsyncFuncCaller/blob/4.23/Resources/imgs/wxss_20191129154636.png)
 
 3.create a custom blueprint actor.Name it to AsyncBPFuncTest_BP.
 ![Create a bp Actor](https://sourceforge.net/projects/asyncfunccaller/files/screenShots/_____20191129134949.png/download)
