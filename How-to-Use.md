@@ -7,6 +7,7 @@
 
 3.create a custom blueprint actor.Name it to AsyncBPFuncTest_BP.
 ![Create a bp Actor](https://github.com/npcbx/AsyncFuncCaller/blob/4.23/Resources/imgs/wxss_20191129134839.png)
+![Create a bp actor2](https://github.com/npcbx/AsyncFuncCaller/blob/4.23/Resources/imgs/wxss_20191129134949.png)
 ![Rename the actor](https://github.com/npcbx/AsyncFuncCaller/blob/4.23/Resources/imgs/wxss_20191129135000.png)
 
 4.Create a custom Bp func,give it some work, make sure it has no return result.
