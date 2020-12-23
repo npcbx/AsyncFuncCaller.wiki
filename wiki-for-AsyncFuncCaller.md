@@ -1,0 +1,1 @@
+1. how to use old version: [how-to-use version1.0](https://github.com/npcbx/AsyncFuncCaller/wiki/How-to-Use)
